@@ -6,4 +6,4 @@ function diff(a, b) {
     }
 }
 
-console.log(diff(25, 5));
+module.exports = diff;
